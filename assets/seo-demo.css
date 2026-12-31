@@ -1,0 +1,22 @@
+#seo-demo{border-radius:22px;padding:clamp(14px,3vw,30px);background:linear-gradient(140deg,#1d1b43,#0d112a 65%);border:1px solid #454673;max-width:890px;margin:24px 0;min-width:0;font-size:15px;font-variant-numeric:tabular-nums}
+#seo-demo :is(button,select){border:1px solid #484976;border-radius:10px;padding:10px 14px;min-height:42px;color:#e9ebff;background:#171a39;font:600 14px Arial;cursor:pointer}
+#seo-demo button:hover{border-color:#bcabff}
+#seo-demo button[aria-pressed=true],#seo-demo button[data-run]{background:#493691;border-color:#9985ff;color:white}
+.sd-top,.sd-bar,.sd-tabs,.sd-dates{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.sd-top{padding-bottom:17px;border-bottom:1px solid var(--line)}
+.sd-top b{font-size:22px;letter-spacing:-.05em}
+.sd-top strong{margin:0;font:600 11px Consolas,monospace;color:#76ebd2;background:#13383e;padding:6px 10px;border-radius:20px;letter-spacing:.04em}
+.sd-bar{margin:18px 0}.sd-tabs{gap:6px}
+.sd-stats,.sd-audit{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#seo-demo .sd-stats button,.sd-audit>div{text-align:left;padding:15px;color:#cfcaef;min-width:0}
+.sd-stats b,.sd-audit b{display:block;font-size:clamp(19px,3vw,31px);margin-top:7px;color:white;letter-spacing:-.04em}
+.sd-read{margin:20px 0 4px;color:#ddd9ff;font-weight:bold}
+.sd-plot{position:relative;height:170px}.sd-plot svg{width:100%;height:100%}
+.sd-plot input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:crosshair}
+.sd-plot:focus-within{outline:1px solid #a79bff}
+.sd-dates{font-size:12px;color:var(--muted);gap:2px}
+.sd-table>div{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px}
+.sd-table small{grid-column:1/-1;font-size:14px}.sd-table span{color:#81e9df;font-size:13px}
+.sd-audit{grid-template-columns:repeat(4,1fr);margin:20px 0}.sd-audit>div{background:#222344;border-radius:12px}
+@media(max-width:620px){#seo-demo :is(button,select){font-size:12px;padding:9px}#seo-demo .sd-stats button{padding:10px 5px;font-size:11px;text-align:center}.sd-stats{gap:4px}.sd-stats b{font-size:17px}.sd-audit{grid-template-columns:1fr 1fr}.sd-table>div{grid-template-columns:1fr}.sd-table small{font-size:12px}.sd-dates{font-size:9px}.sd-plot{height:135px}.sd-tabs{width:100%}.sd-tabs button{flex:1}.sd-top b{font-size:19px}}
+@media(max-width:360px){.sd-stats b{font-size:14px}#seo-demo .sd-stats button{font-size:10px;padding:9px 1px}}
